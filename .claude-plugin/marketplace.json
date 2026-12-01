@@ -1,0 +1,5 @@
+{
+  "name": "stay-awake",
+  "owner": { "name": "amil1111" },
+  "plugins": [{ "name": "stay-awake", "source": "./" }]
+}

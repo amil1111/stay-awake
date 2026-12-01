@@ -1,0 +1,45 @@
+{
+  "name": "stay-awake",
+  "version": "0.1.0",
+  "description": "Keeps the Mac awake while Claude's jobs are running, then lets it sleep again. Options for battery, lid closed and snooze.",
+  "userConfig": {
+    "when": {
+      "type": "string",
+      "title": "Keep awake when",
+      "description": "On which power source the Mac is kept awake while jobs run.",
+      "options": ["always", "plugged-in", "battery"],
+      "default": "always"
+    },
+    "batteryFloor": {
+      "type": "number",
+      "title": "Battery floor (%)",
+      "description": "On battery, let the Mac sleep once the charge drops below this. 0 turns the floor off.",
+      "default": 20
+    },
+    "lidClosed": {
+      "type": "string",
+      "title": "Keep going with the lid closed",
+      "description": "Needs the one-time setup shown by /awake lid-setup.",
+      "options": ["never", "plugged-in", "always"],
+      "default": "never"
+    },
+    "lingerMinutes": {
+      "type": "number",
+      "title": "Stay awake after jobs finish (minutes)",
+      "description": "How long the Mac stays awake after the last job ends.",
+      "default": 5
+    },
+    "keepScreenOn": {
+      "type": "boolean",
+      "title": "Keep the screen on too",
+      "description": "Off: only the computer stays awake and the screen may dim.",
+      "default": false
+    },
+    "maxBackgroundHours": {
+      "type": "number",
+      "title": "Background job limit (hours)",
+      "description": "A background job alone (a server left running, say) keeps the Mac awake at most this long.",
+      "default": 4
+    }
+  }
+}
